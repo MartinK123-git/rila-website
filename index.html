@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Рила планина</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5fff5;
+    color:#1f3b1f;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0b7d3b,#ffffff);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:#0b7d3b;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#0b7d3b;
+    margin-bottom:20px;
+    border-bottom:3px solid #0b7d3b;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.hero-image,
+.gallery img{
+    width:100%;
+    border-radius:12px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+    background:#0b7d3b;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Рила Планина</h1>
+    <p>Най-високата планина в България и на Балканския полуостров</p>
+</header>
+
+<nav>
+    <a href="#history">История</a>
+    <a href="#nature">Природа</a>
+    <a href="#lakes">Седемте езера</a>
+    <a href="#monastery">Рилски манастир</a>
+    <a href="#gallery">Галерия</a>
+</nav>
+
+<section>
+    <img class="hero-image"
+    src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Musala_peak.jpg"
+    alt="Рила">
+</section>
+
+<section id="history">
+    <h2>История</h2>
+    <div class="card">
+        <p>
+        Рила е една от най-известните планини в България. Още от древността
+        районът е бил обитаван от траките. През Средновековието планината
+        придобива голямо значение за българската култура и духовност.
+        Именно тук свети Иван Рилски основава Рилския манастир,
+        който се превръща в символ на българската идентичност.
+        </p>
+    </div>
+</section>
+
+<section id="nature">
+    <h2>Природа</h2>
+    <div class="card">
+        <p>
+        Рила е най-високата планина на Балканите.
+        Най-високият връх е Мусала – 2925 метра.
+        Планината е известна със своите гъсти гори,
+        ледникови езера, водопади и богато разнообразие от растения и животни.
+        </p>
+    </div>
+</section>
+
+<section id="lakes">
+    <h2>Седемте Рилски езера</h2>
+    <div class="card">
+        <p>
+        Седемте Рилски езера са сред най-посещаваните природни забележителности
+        в България. Те са образувани от ледници и всяко езеро има свое име:
+        Сълзата, Окото, Бъбрека, Близнака, Трилистника, Рибното и Долното езеро.
+        </p>
+    </div>
+</section>
+
+<section id="monastery">
+    <h2>Рилски Манастир</h2>
+    <div class="card">
+        <p>
+        Рилският манастир е основан през X век от свети Иван Рилски.
+        Той е част от списъка на ЮНЕСКО за световно културно наследство
+        и е един от най-важните исторически и духовни паметници в България.
+        </p>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Галерия</h2>
+
+    <div class="gallery">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Musala_peak.jpg">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Seven_Rila_Lakes.jpg">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Rila_Monastery.jpg">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Rila_National_Park.jpg">
+
+    </div>
+</section>
+
+<footer>
+    <h3>Рила Планина</h3>
+    <p>Училищен проект за природното богатство на България</p>
+</footer>
+
+</body>
+</html>
